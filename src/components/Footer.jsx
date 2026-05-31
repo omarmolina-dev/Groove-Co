@@ -2,9 +2,9 @@ import './Footer.css'
 
 export default function Footer() {
   const links = {
-    'Tienda': ['Catálogo', 'Géneros', 'Rarezas', 'Novedades'],
-    'Servicios': ['Valuación', 'Compra de colecciones', 'Limpieza de discos', 'Pedidos especiales'],
-    'Legal': ['Aviso de privacidad', 'Términos de servicio', 'Política de envíos'],
+    'Store': ['Catalog', 'Genres', 'Rarities', 'New releases'],
+    'Services': ['Valuation', 'Collection purchases', 'Record cleaning', 'Special orders'],
+    'Legal': ['Privacy policy', 'Terms of service', 'Shipping policy'],
   }
 
   return (
@@ -15,7 +15,7 @@ export default function Footer() {
             <span className="logo-g">G</span>roove <span className="logo-amp">&amp;</span> Co.
           </a>
           <p className="footer-tagline">
-            El sonido que no muere.<br />
+            Sound that never dies.<br />
             Hermosillo, Sonora · Est. 1987.
           </p>
           <div className="footer-social">
@@ -54,10 +54,10 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <p className="footer-copy">
-          © 2025 Groove &amp; Co. · Todos los derechos reservados
+          © 2025 Groove &amp; Co. · All rights reserved
         </p>
         <p className="footer-made">
-          Hecho en Hermosillo, Sonora
+          Made in Hermosillo, Sonora
         </p>
       </div>
     </footer>

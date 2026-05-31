@@ -118,7 +118,7 @@ function RecordCard({ record, delay }) {
               <line x1="10" y1="6" x2="10" y2="14"/>
               <line x1="6" y1="10" x2="14" y2="10"/>
             </svg>
-            Apartar
+            Reserve
           </button>
         </div>
       </div>
@@ -130,17 +130,17 @@ export default function Catalog() {
   const [headerRef, headerVisible] = useReveal()
 
   return (
-    <section id="catálogo" className="catalog">
+    <section id="catalog" className="catalog">
       <div
         ref={headerRef}
         className={`catalog-header ${headerVisible ? 'visible' : ''}`}
       >
-        <span className="section-eyebrow">— Colección destacada</span>
+        <span className="section-eyebrow">— Featured collection</span>
         <h2 className="section-title">
-          Joyas del <em>catálogo</em>
+          Gems of the <em>catalog</em>
         </h2>
         <p className="section-sub">
-          Selección curada de títulos únicos. Todos verificados, limpios y listos para sonar.
+          Curated selection of unique titles. All verified, clean and ready to play.
         </p>
       </div>
 
@@ -151,7 +151,7 @@ export default function Catalog() {
       </div>
 
       <div className="catalog-cta">
-        <a href="#" className="btn-primary">Ver los 12,000+ títulos</a>
+        <a href="#" className="btn-primary">View all 12,000+ titles</a>
       </div>
     </section>
   )

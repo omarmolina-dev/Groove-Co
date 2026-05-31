@@ -6,56 +6,56 @@ const genres = [
     id: 1,
     name: 'Jazz',
     count: '2,400+',
-    desc: 'Miles, Coltrane, Monk. El sonido que definió el siglo.',
+    desc: 'Miles, Coltrane, Monk. The sound that defined the century.',
     decades: ['40s', '50s', '60s', '70s'],
   },
   {
     id: 2,
     name: 'Rock',
     count: '3,100+',
-    desc: 'Clásicos británicos, rock americano y todo lo que vino después.',
+    desc: 'British classics, American rock and everything that came after.',
     decades: ['60s', '70s', '80s', '90s'],
   },
   {
     id: 3,
     name: 'Bolero',
     count: '1,200+',
-    desc: 'Lara, Trio Los Panchos, Vargas. El alma de México en surco.',
+    desc: 'Lara, Trio Los Panchos, Vargas. The soul of Mexico in vinyl.',
     decades: ['40s', '50s', '60s', '70s'],
   },
   {
     id: 4,
     name: 'Soul & Funk',
     count: '980+',
-    desc: 'Otis, James Brown, Aretha. Música que se siente en los huesos.',
+    desc: 'Otis, James Brown, Aretha. Music you feel in your bones.',
     decades: ['60s', '70s', '80s'],
   },
   {
     id: 5,
     name: 'Salsa',
     count: '760+',
-    desc: 'Fania, Celia, Rubén Blades. El Caribe en 33 RPM.',
+    desc: 'Fania, Celia, Rubén Blades. The Caribbean at 33 RPM.',
     decades: ['70s', '80s', '90s'],
   },
   {
     id: 6,
-    name: 'Clásica',
+    name: 'Classical',
     count: '640+',
-    desc: 'Interpretaciones históricas de las grandes casas discográficas.',
+    desc: 'Historic recordings from the great record labels.',
     decades: ['50s', '60s', '70s', '80s'],
   },
   {
     id: 7,
     name: 'Cumbia',
     count: '520+',
-    desc: 'Sonora Santanera, Carlos Vives. Ritmo que cruza fronteras.',
+    desc: 'Sonora Santanera, Carlos Vives. Rhythm that crosses borders.',
     decades: ['60s', '70s', '80s'],
   },
   {
     id: 8,
     name: 'Experimental',
     count: '310+',
-    desc: 'Krautrock, ambient, avant-garde. Para oídos curiosos.',
+    desc: 'Krautrock, ambient, avant-garde. For curious ears.',
     decades: ['70s', '80s', '90s'],
   },
 ]
@@ -86,7 +86,7 @@ function GenreRow({ genre, index }) {
 
       <div className="genre-right">
         <span className="genre-count">{genre.count}</span>
-        <span className="genre-count-label">títulos</span>
+        <span className="genre-count-label">titles</span>
         <svg className="genre-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.2" width="18" height="18">
           <path d="M4 10h12M10 4l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
@@ -104,9 +104,9 @@ export default function Genres() {
         ref={headerRef}
         className={`genres-header ${headerVisible ? 'visible' : ''}`}
       >
-        <span className="section-eyebrow">— Por género</span>
+        <span className="section-eyebrow">— By genre</span>
         <h2 className="section-title">
-          Todo lo que <em>suena</em>
+          Everything that <em>sounds</em>
         </h2>
       </div>
 

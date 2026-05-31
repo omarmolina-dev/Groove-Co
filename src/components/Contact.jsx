@@ -7,7 +7,7 @@ export default function Contact() {
   const [formRef, formVisible] = useReveal()
   const [infoRef, infoVisible] = useReveal()
 
-  const [form, setForm] = useState({ nombre: '', email: '', asunto: '', mensaje: '' })
+  const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
   const [sent, setSent] = useState(false)
 
   const handleChange = e => setForm(f => ({ ...f, [e.target.name]: e.target.value }))
@@ -16,46 +16,46 @@ export default function Contact() {
     e.preventDefault()
     // Simulated send — replace with Formspree or your endpoint
     setSent(true)
-    setForm({ nombre: '', email: '', asunto: '', mensaje: '' })
+    setForm({ name: '', email: '', subject: '', message: '' })
     setTimeout(() => setSent(false), 4000)
   }
 
   const info = [
     {
-      label: 'Dirección',
-      value: 'Av. Sonora 214-A, Centro',
-      sub: 'Hermosillo, Sonora, México',
+      label: 'Address',
+      value: 'Av. Sonora 214-A, Downtown',
+      sub: 'Hermosillo, Sonora, Mexico',
     },
     {
-      label: 'Horario',
-      value: 'Lun – Sáb: 10am – 8pm',
-      sub: 'Domingo: 11am – 5pm',
+      label: 'Hours',
+      value: 'Mon – Sat: 10am – 8pm',
+      sub: 'Sunday: 11am – 5pm',
     },
     {
-      label: 'Teléfono',
+      label: 'Phone',
       value: '662 · 214 · 3387',
-      sub: 'WhatsApp disponible',
+      sub: 'WhatsApp available',
     },
     {
-      label: 'Correo',
+      label: 'Email',
       value: 'hola@grooveco.mx',
-      sub: 'Respondemos en 24h',
+      sub: 'We respond within 24h',
     },
   ]
 
   return (
-    <section id="contacto" className="contact">
+    <section id="contact" className="contact">
       <div
         ref={headerRef}
         className={`contact-header ${headerVisible ? 'visible' : ''}`}
       >
-        <span className="section-eyebrow">— Contáctanos</span>
+        <span className="section-eyebrow">— Contact us</span>
         <h2 className="section-title">
-          Visítanos o <em>escríbenos</em>
+          Visit us or <em>write to us</em>
         </h2>
         <p className="section-sub">
-          Para consultas sobre rarezas, valuación de colecciones,
-          pedidos especiales o simplemente para saludar.
+          For inquiries about rarities, collection valuation,
+          special orders or just to say hello.
         </p>
       </div>
 
@@ -70,26 +70,26 @@ export default function Contact() {
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" width="32" height="32">
                 <path d="M20 6L9 17l-5-5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
-              <p>Mensaje enviado. Te respondemos pronto.</p>
+              <p>Message sent. We'll get back to you soon.</p>
             </div>
           ) : (
             <form className="contact-form" onSubmit={handleSubmit}>
               <div className="form-row">
                 <div className="form-group">
-                  <label className="form-label" htmlFor="nombre">Nombre</label>
+                  <label className="form-label" htmlFor="name">Name</label>
                   <input
-                    id="nombre"
-                    name="nombre"
+                    id="name"
+                    name="name"
                     type="text"
                     className="form-input"
-                    value={form.nombre}
+                    value={form.name}
                     onChange={handleChange}
                     required
-                    placeholder="Tu nombre"
+                    placeholder="Your name"
                   />
                 </div>
                 <div className="form-group">
-                  <label className="form-label" htmlFor="email">Correo</label>
+                  <label className="form-label" htmlFor="email">Email</label>
                   <input
                     id="email"
                     name="email"
@@ -98,45 +98,45 @@ export default function Contact() {
                     value={form.email}
                     onChange={handleChange}
                     required
-                    placeholder="tu@correo.com"
+                    placeholder="you@email.com"
                   />
                 </div>
               </div>
 
               <div className="form-group">
-                <label className="form-label" htmlFor="asunto">Asunto</label>
+                <label className="form-label" htmlFor="subject">Subject</label>
                 <select
-                  id="asunto"
-                  name="asunto"
+                  id="subject"
+                  name="subject"
                   className="form-input form-select"
-                  value={form.asunto}
+                  value={form.subject}
                   onChange={handleChange}
                   required
                 >
-                  <option value="" disabled>Selecciona un tema</option>
-                  <option value="rareza">Consulta sobre rareza</option>
-                  <option value="valuacion">Valuación de colección</option>
-                  <option value="pedido">Pedido especial</option>
-                  <option value="otro">Otro</option>
+                  <option value="" disabled>Select a topic</option>
+                  <option value="rarity">Rarity inquiry</option>
+                  <option value="valuation">Collection valuation</option>
+                  <option value="order">Special order</option>
+                  <option value="other">Other</option>
                 </select>
               </div>
 
               <div className="form-group">
-                <label className="form-label" htmlFor="mensaje">Mensaje</label>
+                <label className="form-label" htmlFor="message">Message</label>
                 <textarea
-                  id="mensaje"
-                  name="mensaje"
+                  id="message"
+                  name="message"
                   className="form-input form-textarea"
-                  value={form.mensaje}
+                  value={form.message}
                   onChange={handleChange}
                   required
-                  placeholder="Cuéntanos qué necesitas..."
+                  placeholder="Tell us what you need..."
                   rows={5}
                 />
               </div>
 
               <button type="submit" className="btn-primary form-submit">
-                Enviar mensaje
+                Send message
               </button>
             </form>
           )}
@@ -163,7 +163,7 @@ export default function Contact() {
                 <circle cx="12" cy="9" r="2.5"/>
               </svg>
               <span>Av. Sonora 214-A</span>
-              <span className="map-sub">Ver en Google Maps</span>
+              <span className="map-sub">View on Google Maps</span>
             </div>
           </div>
         </div>

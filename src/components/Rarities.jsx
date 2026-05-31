@@ -9,7 +9,7 @@ const rarities = [
     label: 'Parlophone · UK Press',
     year: '1963',
     price: '$8,500',
-    note: 'Primera prensada inglesa. Cubierta original en buen estado.',
+    note: 'First UK pressing. Original cover in good condition.',
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ const rarities = [
     label: 'Track Records · UK',
     year: '1967',
     price: '$5,200',
-    note: 'Prensada UK con portada psicodélica original. NM.',
+    note: 'UK pressing with original psychedelic cover. NM.',
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const rarities = [
     label: 'RCA Víctor · México',
     year: '1952',
     price: '$3,800',
-    note: 'Rarísima. Disco de 78 RPM en estado impecable.',
+    note: 'Extremely rare. 78 RPM record in pristine condition.',
   },
 ]
 
@@ -48,7 +48,7 @@ function RarityCard({ item, index }) {
           </div>
         </div>
 
-        <div className="rarity-badge">Rareza</div>
+        <div className="rarity-badge">Rarity</div>
       </div>
 
       <div className="rarity-info">
@@ -64,7 +64,7 @@ function RarityCard({ item, index }) {
         </div>
         <div className="rarity-price-wrap">
           <span className="rarity-price">{item.price}</span>
-          <button className="rarity-btn">Consultar</button>
+          <button className="rarity-btn">Inquire</button>
         </div>
       </div>
     </div>
@@ -76,17 +76,17 @@ export default function Rarities() {
   const [bannerRef, bannerVisible] = useReveal()
 
   return (
-    <section id="rarezas" className="rarities">
+    <section id="rarities" className="rarities">
       <div
         ref={headerRef}
         className={`rarities-header ${headerVisible ? 'visible' : ''}`}
       >
-        <span className="section-eyebrow">— Colección privada</span>
+        <span className="section-eyebrow">— Private collection</span>
         <h2 className="section-title">
-          <em>Rarezas</em> &amp; primeras prensadas
+          <em>Rarities</em> &amp; first pressings
         </h2>
         <p className="section-sub">
-          Piezas únicas verificadas por expertos. Cada disco con su historial de procedencia.
+          Unique pieces verified by experts. Every record with its provenance history.
         </p>
       </div>
 
@@ -102,20 +102,20 @@ export default function Rarities() {
         className={`rarities-banner ${bannerVisible ? 'visible' : ''}`}
       >
         <div className="banner-left">
-          <p className="banner-eyebrow">¿Tienes vinilos que ya no usas?</p>
-          <h3 className="banner-title">Compramos tu colección</h3>
+          <p className="banner-eyebrow">Do you have vinyls you no longer use?</p>
+          <h3 className="banner-title">We buy your collection</h3>
           <p className="banner-body">
-            Valuación gratuita y sin compromiso. Más de 38 años comprando
-            colecciones en Hermosillo y todo el noroeste de México.
+            Free valuation with no commitment. Over 38 years buying
+            collections in Hermosillo and throughout northwest Mexico.
           </p>
         </div>
         <div className="banner-right">
           <div className="banner-divider" />
           <div className="banner-stat">
             <span className="banner-num">+500</span>
-            <span className="banner-label">Colecciones compradas</span>
+            <span className="banner-label">Collections purchased</span>
           </div>
-          <a href="#contacto" className="btn-primary">Valuar mi colección</a>
+          <a href="#contact" className="btn-primary">Get my collection valued</a>
         </div>
       </div>
     </section>

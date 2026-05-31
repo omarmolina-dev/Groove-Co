@@ -11,7 +11,7 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const links = ['Catálogo', 'Géneros', 'Rarezas', 'Nosotros', 'Contacto']
+  const links = ['Catalog', 'Genres', 'Rarities', 'About', 'Contact']
 
   return (
     <>
@@ -31,13 +31,13 @@ export default function Navbar() {
           className="nav-cta"
           onClick={() => document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' })}
         >
-          Visitar tienda
+          Visit store
         </button>
 
         <button
           className="nav-toggle"
           onClick={() => setOpen(true)}
-          aria-label="Abrir menú"
+          aria-label="Open menu"
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" width="22" height="22">
             <line x1="3" y1="7" x2="21" y2="7" />
@@ -49,7 +49,7 @@ export default function Navbar() {
 
       {open && (
         <div className="mobile-overlay">
-          <button className="mobile-close" onClick={() => setOpen(false)} aria-label="Cerrar">
+          <button className="mobile-close" onClick={() => setOpen(false)} aria-label="Close">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" width="24" height="24">
               <line x1="4" y1="4" x2="20" y2="20" />
               <line x1="20" y1="4" x2="4" y2="20" />
